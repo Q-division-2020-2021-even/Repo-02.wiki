@@ -6,7 +6,6 @@
 
 
 
-https://photos.app.goo.gl/arQXFTW8qaNiuAZf6
 
 
 
