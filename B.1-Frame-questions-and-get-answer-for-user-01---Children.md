@@ -14,10 +14,8 @@
 
 ##  Pick the answers for Objectives from the table 1 and add them here. 
 
-|_________|____________________________________________|_______Guide review_______| 
-|---------|--------------------------------------------|--------------------------|
 
-| Number | Objectives(Pick answers marked with O) | C1 | C2 | C3 | C4 |
+| Number | Objectives(Pick answers marked with O) | C1 | C2 | C3 | C4 |            
 |--------|----------------------------------------|----|----|----|----|
 | 1 | Blue in color | | | | |
 | 2 | Medium | | | | |
