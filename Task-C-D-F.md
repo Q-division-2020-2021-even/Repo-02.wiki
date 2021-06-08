@@ -1,4 +1,5 @@
-Task C: Combine objectives for user 01 and user 02 
+
+Task C: Combine objectives for user 01 and user 02
 
 | sl.no |   List all objectives    |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
@@ -14,8 +15,11 @@ Task C: Combine objectives for user 01 and user 02
 |10| Medium |  Owner | Common with 2 |
 
 
-Task D: Combine constrains for user 01 and user 02 
 
+
+
+
+Task D: Combine constrains for user 01 and user 02 
 
 | sl.no |   List all constrains    |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
@@ -26,8 +30,13 @@ Task D: Combine constrains for user 01 and user 02
 |5| 1-1.5 cm | Owner | Unique |
 
 
-Task F: Combine functions for user 01 and user 02
 
+
+
+
+
+
+Task F: Combine functions for user 01 and user 02
 
 | sl.no |   List all functions     |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
