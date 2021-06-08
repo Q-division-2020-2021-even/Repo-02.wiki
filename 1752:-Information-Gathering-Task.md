@@ -5,5 +5,8 @@
 |2| https://youtu.be/MlFsrw6dhDw | Glue helps to join/attach the cardboard. Blade is used to cut the cardboard that is used. Rubber band is used to pull and release of ball. Bottle lid helps to basket the ball. Marker is used to draw lines. Paper glass is being cut and used as a basket. Spoon is used as support for bottle lid. | Thick cardboard, blade, glue, rubberband, bottle lid, marker, paper glass, spoon. | -- |
 
 
+Pick the answers for Objectives from the table 1 and add them here. 
 
 
+| Number | Objectives(Pick answers marked with O) | C1 | C2 | C3 | C4 |
+|--------|----------------------------------------|----|----|----|----|
