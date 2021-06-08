@@ -10,3 +10,18 @@
 |8.Do you need any extra option?|Restart option|F|
 |9.Do you need music or sound effects while playing a gaming?|Only music|F|
 |10.What should be the colour of the ball?|White|O|
+
+
+Pick the answers for Objectives from the table 1 and add them here. 
+
+
+
+
+
+
+
+
+
+
+
+
