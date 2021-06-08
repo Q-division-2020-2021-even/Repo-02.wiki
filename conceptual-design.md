@@ -41,11 +41,15 @@
 
 
 ### Means used in the concept
-|Subfunctions|Concept 1|Concept 2|Concept 3|
-|------------|---------|---------|---------|
-|||||
-|||||
-|||||
+|Subfunctions|Concept 1|Concept 2|Concept 3|Is Unique? Select Yes or No|
+|------------|---------|---------|---------|---------------------------|
+|Holding the maze |long bar|four pillars|rope|YES|
+|holding the ball|small hole|net|pipe|YES|
+|movement of the maze|servo motor|dc motor|vibration motor|YES|
+|lights|LED|RGB LED|RGB LED|NO|
+|sounds|piezo|small bt speakers|small bt speakers|YES|
+|restart the game|button|manually|manually|YES|
+|structure of maze board|card board|wood|thermocol|YES|
 
 
 
