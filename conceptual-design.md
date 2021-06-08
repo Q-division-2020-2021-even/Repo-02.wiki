@@ -14,7 +14,7 @@
 |11|		|no lagg in moving the ball|
 
 
-### function tree
+### Function tree
     
 
 | Maze holding unit | Notification | Controller |
