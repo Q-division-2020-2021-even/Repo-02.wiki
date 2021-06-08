@@ -40,6 +40,15 @@
 | Structure of maze board | Card board | Wood | Thermocol |
 
 
+### Means used in the concept
+|Subfunctions|Concept 1|Concept 2|Concept 3|
+|------------|---------|---------|---------|
+|||||
+|||||
+|||||
+
+
+
 
 
 
