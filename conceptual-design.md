@@ -1,0 +1,60 @@
+###  Identifying the Functions
+|Sl.No|	Functions from User Perspective|Functions from Designer perspective|
+|-----|--------------------------------|-----------------------------------|
+|1|restart the game|Beep sound when game gets over|
+|2|easy movement of the ball|"Well done" message when the game is over|
+|3|		|sound effect while playing| 
+|4|		|Lights should on when game gets started|
+|5|		|maze board should move front|
+|6|		|maze board should move back|
+|7|		|maze board to move left|
+|8|		|maze board to move right|
+|9|		|led lighting to work in night|
+|10|		|medium level branching |
+|11|		|no lagg in moving the ball|
+
+
+### function tree
+    
+
+| Maze holding unit | Notification | Controller |
+|-------------------|--------------|------------|
+| Medium level branching | Red light when game gets over | Move up |
+| Maze board should move front | Beep sound when game get over | Move down |
+|Maze board should move back | "Good luck next time" message when player fails to complete game in 100 seconds | Move left |
+| Maze board should move left | Light should on when game gets started | Move right |
+| Maze board should move right | Led lighting to work in night | Restart button |
+| | Sound effect while playing game | |
+
+
+### Morphological Chart
+
+| Subfunctions | Means 1 | Means 2 | Means 3 | 
+|--------------|---------|---------|---------|
+| Holding of the maze | Long bar | Four pillars | Spring |
+| Holding the ball | Small hole | Net | Pipe |
+| Movement of maze | Servo motor | DC motor | Vibration motor |
+| Sound | Piezo | Small BT speakers | Small BT speakers |
+| Light | LED | RGB LED | RGB LED |
+| Restart the game | Button | Manually | Manually |
+| Structure of maze board | Card board | Wood | Thermocol |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
