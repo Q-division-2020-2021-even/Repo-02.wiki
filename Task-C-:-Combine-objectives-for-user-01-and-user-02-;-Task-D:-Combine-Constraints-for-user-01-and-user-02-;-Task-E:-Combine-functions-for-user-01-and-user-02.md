@@ -1,7 +1,7 @@
 
 Task C: Combine objectives for user 01 and user 02
 
-| sl.no |   List all objectives    |   User name   | Write(common, unique, contradictory) |
+| Sl.no |   List all objectives    |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
 |1| Blue in color | Children | Unique |
 |2| Medium | Children | common with 10 |
@@ -21,7 +21,7 @@ Task C: Combine objectives for user 01 and user 02
 
 Task D: Combine constrains for user 01 and user 02 
 
-| sl.no |   List all constrains    |   User name   | Write(common, unique, contradictory) |
+| Sl.no |   List all constrains    |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
 |1| 6.4 *2.96 inch | Children | Unique |
 |2| Less than 2kg | Owner | Unique |
@@ -36,9 +36,9 @@ Task D: Combine constrains for user 01 and user 02
 
 
 
-Task F: Combine functions for user 01 and user 02
+Task E: Combine functions for user 01 and user 02
 
-| sl.no |   List all functions     |   User name   | Write(common, unique, contradictory) |
+| Sl.no |   List all functions     |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
 |1| "Well done" with music | Children | Unique |
 |2|  Four buttons to move up ,down and sideways | Children | Unique |
