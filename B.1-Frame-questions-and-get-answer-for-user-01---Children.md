@@ -12,7 +12,7 @@
 |10.What should be the colour of the ball?|White|O|
 
 
-##  Pick the answers for Objectives from the table 1 and add them here. 
+###  Pick the answers for Objectives from the table 1 and add them here. 
 
 
 | Number | Objectives(Pick answers marked with O) | C1 | C2 | C3 | C4 |            
@@ -38,7 +38,7 @@ C3- Objective is expressed as verbal statement.
 C4- Objective is written in its simplest form . It cannot be represented any simpler
 
 
-## Pick the answers for constraints from the table 1 and add them here. 
+### Pick the answers for constraints from the table 1 and add them here. 
 
 | Number | Constrains(Pick answers marked with C) | B1 | B2 | B3 |
 |--------|----------------------------------------|----|----|----|
@@ -53,7 +53,7 @@ B2- Constraint is framed such that it limits the design space.
 B3- Constraints are relevant to the selected user groups.
 
 
-## Pick the answers for functions from the table 1 and add them here. 
+### Pick the answers for functions from the table 1 and add them here. 
 | Number | List the functions (Pick answers marked with F) | C1 | C2 | C3 | C4 | C5 |
 |--------|-------------------------------------------------|----|----|----|----|----|
 | 1 |  “well done” with music | |  | | | |
