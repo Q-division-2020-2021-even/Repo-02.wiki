@@ -1,5 +1,5 @@
 # Welcome to our project
-## Need statement: maze game
+## Need statement: Maze game
 
 |Sl.no.|Student Namme| Roll no.|Student's USN|
 |------|-------------|---------|-------------|
