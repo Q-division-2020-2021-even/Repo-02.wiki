@@ -9,4 +9,5 @@
 |4|Anish|1751|01fe20bee006|
 
 
+## MAZE BOARD GAME
 ![maze game](http://www.javelin-tech.com/blog/wp-content/uploads/2011/08/Finished-Labyrinth-Game.jpg)
