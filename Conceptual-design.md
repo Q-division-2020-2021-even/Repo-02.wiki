@@ -29,27 +29,27 @@
 
 ### Morphological Chart
 
-| Subfunctions | Means 1 | Means 2 | Means 3 | 
-|--------------|---------|---------|---------|
-| Holding of the maze | Long bar | Four pillars | Spring |
-| Holding the ball | Small hole | Net | Pipe |
-| Movement of maze | Servo motor | DC motor | Vibration motor |
-| Sound | Piezo | Small BT speakers | Small BT speakers |
-| Light | LED | RGB LED | RGB LED |
-| Restart the game | Button | Manually | Manually |
-| Structure of maze board | Card board | Wood | Thermocol |
+| Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | 
+|--------------|---------|---------|---------|---------|
+| Holding of the maze | Long bar | Four pillars | Spring | |
+| Holding the ball | Small hole | Net | Pipe | |
+| Movement of maze | Servo motor | DC motor | Vibration motor ||
+| Sound | Piezo | Small BT speakers | ||
+| Light | LED | RGB LED | ||
+| Restart the game | Button | Manually |  ||
+| Structure of maze board | Card board | Wood | Thermocol ||
 
 
 ### Means used in the concept
-|Subfunctions|Concept 1|Concept 2|Concept 3|Is Unique? Select Yes or No|
-|------------|---------|---------|---------|---------------------------|
-|Holding the maze |long bar|four pillars|rope|YES|
-|holding the ball|small hole|net|pipe|YES|
-|movement of the maze|servo motor|dc motor|vibration motor|YES|
-|lights|LED|RGB LED|RGB LED|NO|
-|sounds|piezo|small bt speakers|small bt speakers|YES|
-|restart the game|button|manually|manually|YES|
-|structure of maze board|card board|wood|thermocol|YES|
+|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4 | Is Unique? Select Yes or No|
+|------------|---------|---------|---------|----------|----------------------------|
+| Holding the maze | Long bar | Four pillars |Rope | |YES|
+| Holding the ball |Small hole |Net |Pipe ||YES|
+| Movement of the maze |Servo motor| Dc motor| vibration motor | |YES|
+| Lights| LED| RGB LED |RGB LED ||NO|
+| Sounds |Piezo |Small BT speakers |Small BT speakers | |YES|
+| Restart the game |Button |Manually |Manually  ||YES|
+| Structure of maze board |Card board |Wood |Thermocol ||YES|
 
 
 
