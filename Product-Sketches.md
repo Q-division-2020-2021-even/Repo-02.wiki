@@ -9,7 +9,7 @@
 ------------------------------
 ### 1751-Design Model
 
-
+![_Minggu_,__13___Juni___2021](https://user-images.githubusercontent.com/83571871/121813972-331da280-cc8c-11eb-8670-3a65b6192c59.png)
 
 --------------------------------------
 ### 1752-Design Model
