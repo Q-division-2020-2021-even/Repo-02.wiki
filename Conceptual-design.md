@@ -26,6 +26,7 @@
 | Maze board should move right | Led lighting to work in night | Restart button |
 | | Sound effect while playing game | |
 
+![DDD](https://user-images.githubusercontent.com/83581278/121813390-7591b000-cc89-11eb-893f-b66fbd40d2ac.PNG)
 
 ### Morphological Chart
 
