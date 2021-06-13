@@ -34,7 +34,7 @@
 | Holding of the maze | Long bar | Four pillars | Spring | Cardboard box|
 | Holding the ball | Small hole | Net | Pipe | Box |
 | Movement of maze | Servo motor | DC motor | Joystick | Mobile |
-| Sound | Piezo | Small BT speakers |mobile speakers|laptop speakers|
+| Sound | Piezo | Small BT speakers |Mobile speakers|Laptop speakers|
 | Light | LED | RGB LED | ||
 | Restart the game | Button | Manually |||
 | Structure of maze board | Card board | Wood | Thermocol |plastic|
