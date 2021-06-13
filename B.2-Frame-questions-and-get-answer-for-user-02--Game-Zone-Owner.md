@@ -1,4 +1,4 @@
-## Frame questions and get answer for user 02 -game zone owner 
+## Frame questions and get answer for user 02 -Game Zone Owner 
 |Frame the question and ask your patner|Write Answer|Is the answer an objective, constraint or function|
 |--------------------------------------|------------|--------------------------------------------------|
 |1.What will be the weight of the game ?|Less than 2 kg|C|
