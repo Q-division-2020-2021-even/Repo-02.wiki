@@ -43,8 +43,8 @@
 ### Means used in the concept
 |Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4 | Is Unique? Select Yes or No|
 |------------|---------|---------|---------|----------|----------------------------|
-| Holding the maze | Long bar | Four pillars |Rope | |YES|
-| Holding the ball |Small hole |Net |Pipe ||YES|
+| Holding the maze | Long bar | Four pillars |Rope | Cardborad box |YES|
+| Holding the ball |Small hole |Net |Pipe | Box |YES|
 | Movement of the maze |Servo motor| Dc motor| vibration motor | |YES|
 | Lights| LED| RGB LED |RGB LED ||NO|
 | Sounds |Piezo |Small BT speakers |Small BT speakers | |YES|
