@@ -32,7 +32,7 @@
 | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | 
 |--------------|---------|---------|---------|---------|
 | Holding of the maze | Long bar | Four pillars | Spring | Cardboard box|
-| Holding the ball | Small hole | Net | Pipe | |
+| Holding the ball | Small hole | Net | Pipe | Box |
 | Movement of maze | Servo motor | DC motor | Vibration motor ||
 | Sound | Piezo | Small BT speakers | ||
 | Light | LED | RGB LED | ||
