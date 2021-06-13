@@ -45,7 +45,7 @@
 |------------|---------|---------|---------|----------|----------------------------|
 | Holding the maze | Long bar | Four pillars |Rope | Cardborad box |YES|
 | Holding the ball |Small hole |Net |Pipe | Box |YES|
-| Movement of the maze |Servo motor| Dc motor| vibration motor | |YES|
+| Movement of the maze |Servo motor| Dc motor| Joystick | Mobile |YES|
 | Lights| LED| RGB LED |RGB LED ||NO|
 | Sounds |Piezo |Small BT speakers |Small BT speakers | |YES|
 | Restart the game |Button |Manually |Manually  ||YES|
