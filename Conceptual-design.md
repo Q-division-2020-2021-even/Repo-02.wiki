@@ -47,9 +47,9 @@
 | Holding the ball |Small hole |Net |Pipe | Box |YES|
 | Movement of the maze |Servo motor| Dc motor| Joystick | Mobile |YES|
 | Lights| LED| RGB LED |RGB LED ||NO|
-| Sounds |Piezo |Small BT speakers |Small BT speakers | |YES|
+| Sounds |Piezo |Small BT speakers |Mobile speakers | Laptop speakers |YES|
 | Restart the game |Button |Manually |Manually  ||YES|
-| Structure of maze board |Card board |Wood |Thermocol ||YES|
+| Structure of maze board |Card board |Wood |Thermocol | Plastic |YES|
 
 
 
