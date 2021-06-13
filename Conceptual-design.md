@@ -36,7 +36,7 @@
 | Movement of maze | Servo motor | DC motor | Joystick | Mobile |
 | Sound | Piezo | Small BT speakers |Mobile speakers|Laptop speakers|
 | Light | LED | RGB LED | ||
-| Restart the game | Button | Manually |||
+| Restart the game | Manually | Button |||
 | Structure of maze board | Card board | Wood | Thermocol |plastic|
 
 
@@ -48,7 +48,7 @@
 | Movement of the maze |Servo motor| Dc motor| Joystick | Mobile |YES|
 | Lights| LED| RGB LED |RGB LED ||NO|
 | Sounds |Piezo |Small BT speakers |Mobile speakers | Laptop speakers |YES|
-| Restart the game |Button |Manually |Manually  ||YES|
+| Restart the game |Manually | Button |Manually  ||YES|
 | Structure of maze board |Card board |Wood |Thermocol | Plastic |YES|
 
 
