@@ -7,7 +7,7 @@
 |4.What will be the material used for the game ?|Cardboard (easy to move)|   C|
 |5.What will be the budget of the game?|Less than Rs.4000|C|
 |6.What will be the dimensions of the game ?|1.5ft*1.5ft*2ft|C|
-|7.Do you want to make it favorable for the night time ?|Led lightning|F|
+|7.Do you want to make it favorable for the night time ?|lightning|F|
 |8. What will be the colour of the ball?|White |C|
 |9.What will be the radius of the ball?|1-1.5 cm|C|
 |10.What should be the difficulty level of the  game ?|Medium|O|
