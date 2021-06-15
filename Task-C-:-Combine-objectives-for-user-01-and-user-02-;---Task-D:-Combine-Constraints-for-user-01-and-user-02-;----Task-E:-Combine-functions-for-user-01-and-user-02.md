@@ -41,7 +41,7 @@ Task E: Combine functions for user 01 and user 02
 |3| Restart option | Children | Unique |
 |4| Only music | Children | Unique |
 |5| Lightning |Owner | Unique |
-|6| Beep sound when the game is over | Owner | Children |
+|6| Beep sound when the game is over | Owner | unique|
 
 
 
