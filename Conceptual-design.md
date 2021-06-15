@@ -32,7 +32,7 @@
 
 | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | 
 |--------------|---------|---------|---------|---------|
-| Holding of the maze |  | Four ![unnamed](https://user-images.githubusercontent.com/83571871/122053586-80bd1b00-ce04-11eb-836c-9495b8c07acf.jpg)
+| Holding of the maze |  | ![unnamed](https://user-images.githubusercontent.com/83571871/122053586-80bd1b00-ce04-11eb-836c-9495b8c07acf.jpg)
 pillars | Spring | Cardboard box|
 | Holding the ball | Small hole | Net | Pipe | Box |
 | Movement of maze | Servo motor | DC motor | Joystick | Mobile |
