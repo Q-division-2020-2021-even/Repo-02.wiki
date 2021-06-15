@@ -26,8 +26,9 @@ Task D: Combine constrains for user 01 and user 02
 |4| 1.5ft*1.5ft*2ft | Owner | Unique |
 |5| 1-1.5 cm | Owner | Unique |
 |6| Cardboard (easy to move) | Owner | Unique |
-|5| White | Children | Common with 8|
+|5| White | Children | Common with 7|
 |6|Maze board game | Children | Unique |
+|7|white colour|owner|common with 5|
 
 
 
