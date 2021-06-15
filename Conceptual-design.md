@@ -32,8 +32,8 @@
 
 | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | 
 |--------------|---------|---------|---------|---------|
-| Holding of the maze | ![unnamed](https://user-images.githubusercontent.com/83571871/122053586-80bd1b00-ce04-11eb-836c-9495b8c07acf.jpg) | Four pillars | ![small-hole-jagged-edges-cardboard-damaged-carton-surface-215675785](https://user-images.githubusercontent.com/83571871/122054362-3be5b400-ce05-11eb-944a-1d6a6edf4310.jpg) | Cardboard box|
-| Holding the ball | Small hole | Net | Pipe | Box |
+| Holding of the maze | ![unnamed](https://user-images.githubusercontent.com/83571871/122053586-80bd1b00-ce04-11eb-836c-9495b8c07acf.jpg) | Four pillars | spring | Cardboard box|
+| Holding the ball | ![small-hole-jagged-edges-cardboard-damaged-carton-surface-215675785](https://user-images.githubusercontent.com/83571871/122054362-3be5b400-ce05-11eb-944a-1d6a6edf4310.jpg)| Net | Pipe | Box |
 | Movement of maze | Servo motor | DC motor | Joystick | Mobile |
 | Sound | Piezo | Small BT speakers |Mobile speakers|Laptop speakers|
 | Light | LED | RGB LED | ||
