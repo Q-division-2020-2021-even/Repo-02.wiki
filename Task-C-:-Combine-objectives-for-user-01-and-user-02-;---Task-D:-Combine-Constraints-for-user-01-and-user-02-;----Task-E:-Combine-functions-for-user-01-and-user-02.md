@@ -9,8 +9,7 @@ Task C: Combine objectives for user 01 and user 02
 |4| Single player | Children | Common with 6|
 |5| Single player | Owner | Common with 4 |
 |6| Offline mode | Owner | Common with 3 |
-|7| White | Owner | Common with 5 |
-|8| Medium |  Owner | Common with 2 |
+|7| Medium |  Owner | Common with 2 |
 
 
 
@@ -28,7 +27,7 @@ Task D: Combine constrains for user 01 and user 02
 |5| 1-1.5 cm | Owner | Unique |
 |6| Cardboard (easy to move) | Owner | Unique |
 |5| White | Children | Common with 9|
-
+|6|Maze board game | Children | Unique |
 
 
 
