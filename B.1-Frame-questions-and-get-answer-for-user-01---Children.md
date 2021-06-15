@@ -9,6 +9,6 @@
 |7.What should be the screeen size?|6.4*22.96inch|C|
 |8.Do you need any extra option?|Restart option|F|
 |9.Do you need music or sound effects while playing a gaming?|Only music|F|
-|10.What should be the colour of the ball?|White|O|
+|10.What should be the colour of the ball?|White|c|
 
 
