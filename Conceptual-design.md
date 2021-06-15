@@ -1,8 +1,8 @@
 ###  Identifying the Functions
-|Sl.No|	Functions from User Perspective|Functions from Designer perspective|
+|Sl.No|	Functions from User Perspective| Functions from Designer perspective|
 |-----|--------------------------------|-----------------------------------|
-|1|Restart the game|Beep sound when game gets over|
-|2|Easy movement of the ball|"Well done" message when the game is over|
+|1|Restart the game| Beep sound when game gets over|
+|2|Easy control of the maze board| "Well done" message when the game is over|
 |3|		|sound effect while playing| 
 |4|		|Lights should on when game gets started|
 |5|		|maze board should move front|
@@ -11,7 +11,7 @@
 |8|		|maze board to move right|
 |9|		|led lighting to work in night|
 |10|		|medium level branching |
-|11|		|no lagg in moving the ball|
+|11|		|no lag in moving the ball|
 
 
 ### Function tree
