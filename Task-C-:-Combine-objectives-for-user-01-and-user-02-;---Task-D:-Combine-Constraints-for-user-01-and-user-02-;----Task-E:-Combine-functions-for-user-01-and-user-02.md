@@ -4,9 +4,9 @@ Task C: Combine objectives for user 01 and user 02
 | Sl.no |   List all objectives    |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
 |1| Blue in color | Children | Unique |
-|2| Medium | Children | common with 10 |
-|3| Offline | children | Common with 7 |
-|4| Single player | Children | Common with 6|
+|2| Medium | Children | common with 7 |
+|3| Offline | children | Common with 6 |
+|4| Single player | Children | Common with 5|
 |5| Single player | Owner | Common with 4 |
 |6| Offline mode | Owner | Common with 3 |
 |7| Medium |  Owner | Common with 2 |
