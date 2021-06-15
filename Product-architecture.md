@@ -13,14 +13,14 @@
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-| Safety                   |        |  Datum     |       |       |
-| Easy of use              |        |  Datum     |       |       |
-| Portability              |        |  Datum     |       |       |
-| Use of standard parts    |        |  Datum     |       |       | 
-| Cost                     |        |  Datum     |       |       | 
-| Score(+)                 |        |  Datum     |       |       | 
-| Score(-)                 |        |  Datum     |       |       |
-| Total                    |        |  Datum     |       |       |
+| Safety                 | 10 |  + +    |  Datum     |    + +  |   + +   |
+| Easy of use            | 9  |  + +    |  Datum     |   + +   |    +    |
+| Portability            | 8  |  + +    |  Datum     |    + -  |   - -   |
+| Use of standard parts  | 8  |  + +    |  Datum     |  + -    |    +    | 
+| Cost                   | 6  |   +     |  Datum     |   + -   |   - -   | 
+| Score(+)               |    |   +76   |     0      |   +62   |   +37   | 
+| Score(-)               |    |   +0    |     0      |   -22   |   -28   |
+| Total                  |    |   +76   |     0      |   +44   |    +9   |
 
 
 
