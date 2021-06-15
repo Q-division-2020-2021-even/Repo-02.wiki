@@ -36,7 +36,7 @@
 | Holding the ball | ![small-hole-jagged-edges-cardboard-damaged-carton-surface-215675785](https://user-images.githubusercontent.com/83571871/122054362-3be5b400-ce05-11eb-944a-1d6a6edf4310.jpg)| Net | Pipe | Box |
 | Movement of maze | ![download](https://user-images.githubusercontent.com/83571871/122054431-4acc6680-ce05-11eb-928e-715a787dfc12.jpg)
  | DC motor | Joystick | Mobile |
-| Sound | Piezo | Small BT speakers |Mobile speakers|Laptop speakers|
+| Sound | ![download (1)](https://user-images.githubusercontent.com/83571871/122055081-e362e680-ce05-11eb-8977-8e9b75443145.jpg) | Small BT speakers |Mobile speakers|Laptop speakers|
 | Light | LED | RGB LED | ||
 | Restart the game | Manually | Button |||
 | Structure of maze board | Card board | Wood | Thermocol |plastic|
