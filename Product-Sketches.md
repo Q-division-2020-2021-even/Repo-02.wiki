@@ -18,5 +18,6 @@
 --------------------------------------
 ### 1752-Design Model
 
-![20210610_112241a](https://user-images.githubusercontent.com/83573258/121811482-2ac06a00-cc82-11eb-82af-7797b234ea52.jpg)
+![20210616_090132](https://user-images.githubusercontent.com/83573258/122154053-c8ce5300-ce81-11eb-91e4-8fcd8b108bf8.jpg)
+
 -----------------------------------------
