@@ -39,7 +39,7 @@
 |   | Cost |0|
 | 3 | Safety |20| It is made-up of Thermocol which is light and handy | 
 |   | Easy of use |  18 | Better control than model 2 |
-|   | Portability | 0 | Thermocol is not so durable |
+|   | Portability | 0 | Thermocol is not so strong |
 |   |  Use of standard  parts | 0 | Joystick and laptop speakers are used |
 |   | Cost |0| It costs little more than model 2 because of mobile speakers used |
 | 4 | Safety |20| It looks safe as we have used plastic |
