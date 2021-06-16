@@ -43,7 +43,7 @@
 |   | Cost |0| It costs little more than model 2 because of mobile speakers used |
 | 4 | Safety |20| It looks safe as we have used plastic |
 |   | Easy of use |9|  It would be little difficult because of laptop |
-|   | Portability |-16| It would be tougher for carry because of laptop |
+|   | Portability |-16| It would be tougher to carry because of laptop |
 |   |  Use of standard  parts |8| Because of mobile and laptop |
 |   | Cost |-12| As it has lot of costly components like mobile n laptop |
 
