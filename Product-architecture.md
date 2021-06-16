@@ -22,5 +22,7 @@
 | Score(-)               |    |   +0    |     0      |   -22   |   -28   |
 | Total                  |    |   +76   |     0      |   +44   |    +9   |
 
-
+| Design 1| Design 2 |
+|---------|----------|
+|![WhatsApp Image 2021-06-16 at 9 06 51 AM](https://user-images.githubusercontent.com/83573258/122154353-73467600-ce82-11eb-9c42-ed41476d82f0.jpeg)|![20210616_090132](https://user-images.githubusercontent.com/83573258/122154941-9e7d9500-ce83-11eb-867c-dcc0c04578bb.jpg)|
 
