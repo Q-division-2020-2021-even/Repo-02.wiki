@@ -1,4 +1,5 @@
-![WhatsApp Image 2021-06-16 at 3 42 16 PM](https://user-images.githubusercontent.com/83570046/122202036-431ac980-ceba-11eb-938b-8e9694ef3c12.jpeg)
+![WhatsApp Image 2021-06-16 at 4 42 11 PM](https://user-images.githubusercontent.com/83570046/122209205-e6bba800-cec1-11eb-87ea-2f86bbc72c21.jpeg)
+
 
 ### Task-1 Assign weights to objectives 
 | Objectives | Weights |
