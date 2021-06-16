@@ -8,7 +8,8 @@
 ----------------------------------
 ### 1713-Design Model
 
-![WhatsApp Image 2021-06-16 at 4 35 39 PM](https://user-images.githubusercontent.com/83570046/122208684-3baaee80-cec1-11eb-85ec-4bef7c2946de.jpeg)
+![model3a](https://user-images.githubusercontent.com/83573258/122208872-80368a00-cec1-11eb-96fb-fbdd7a0efffa.jpeg)
+
 
 
 ------------------------------
