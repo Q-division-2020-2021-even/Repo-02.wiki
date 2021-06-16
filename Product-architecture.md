@@ -2,7 +2,7 @@
 
 | Objectives | Weights |
 |------------|---------|
-| Safety | 10  |
+| Safety | 10  |                                                 
 | Easy of use | 9  |
 | Portability |  8 |
 | Use of standard parts | 8 |
