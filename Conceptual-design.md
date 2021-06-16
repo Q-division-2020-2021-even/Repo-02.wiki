@@ -9,7 +9,7 @@
 |6|		|maze board should move back|
 |7|		|maze board to move left|
 |8|		|maze board to move right|
-|9|		|led lighting to work in night|
+|9|		|lighting to work in night|
 |10|		|medium level branching |
 |11|		|no lag in moving the ball|
 
