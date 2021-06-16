@@ -3,7 +3,7 @@
 |-----|--------------------------------|-----------------------------------|
 |1|Restart the game| Beep sound when game gets over|
 |2|Easy control of the maze board| "Well done" message when the game is over|
-|3|		|sound effect while playing| 
+|3|Easy movement of ball|sound effect while playing| 
 |4|		|Lights should on when game gets started|
 |5|		|maze board should move front|
 |6|		|maze board should move back|
