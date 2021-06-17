@@ -26,7 +26,7 @@
 | Maze board should move right | Lighting to work in night | Restart button |
 | | Sound effect while playing game | |
 
-![jsdjihvjidhs](https://user-images.githubusercontent.com/83581278/122425564-34f9a580-cfad-11eb-8726-dfe1281214b1.PNG)
+
 
 
 
