@@ -21,7 +21,7 @@
 | Medium level          | 5  |   +     |    +   |  Datum      |    +    | 
 | Score(+)              |    |    35   |    27  |    0        |   27    |  
 | Score(-)              |    |   +0    |   -7   |    0        |   -7    |
-| Total                 |    |   35       20    |     0       |    20   |
+| Total                 |    |   35    |   20    |     0       |    20   |
 
 
 | Design no | Objective | Score allocated | Justification for the score |
