@@ -23,7 +23,7 @@
 | Maze board should move front | Beep sound when game get over | Move down |
 | Maze board should move back | "Good luck next time" message when player fails to complete game in 100 seconds | Move left |
 | Maze board should move left | Light should on when game gets started | Move right |
-| Maze board should move right | Led lighting to work in night | Restart button |
+| Maze board should move right | Lighting to work in night | Restart button |
 | | Sound effect while playing game | |
 
 ![Capture](https://user-images.githubusercontent.com/83581278/122093933-313d1600-ce29-11eb-9e66-28ae69eedf96.PNG)
