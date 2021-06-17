@@ -32,7 +32,7 @@
 |   | Medium level    |5|  
 | 2 | Portability   |8  |As it is not connected to any electronic devices it is easily portable | 
 |   | Offline player |7 |No internet connectivity is needed |
-|   | Single player  |0  |
+|   | Single player  |0  | It would be difficult for players 
 |   |  Medium level   |5 |
 | 3 | Portability   |0| |
 |   | Offline player |0| |
