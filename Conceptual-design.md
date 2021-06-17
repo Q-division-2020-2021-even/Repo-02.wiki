@@ -49,7 +49,7 @@
 |------------|---------|---------|---------|----------|----------------------------|
 | Holding the maze | Long bar | Four pillars |Rope | Cardborad box |YES|
 | Holding the ball |Small hole |Net |Pipe | Box |YES|
-| Controlling of the maze |Joystick| Dc motor| Four buttons | Mobile |YES|
+| Controlling of the maze |Joystick| Tab| Four buttons | Mobile |YES|
 | Lights| LED| Bulb| Small tubelight| RGB LED |yes|
 | Sounds |Piezo |Small BT speakers |Mobile speakers | Laptop speakers |YES|
 | Restart the game |Manually | Button | Half pipe||YES|
