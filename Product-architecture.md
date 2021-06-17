@@ -4,10 +4,10 @@
 ### Task-1 Assign weights to objectives 
 | Objectives | Weights |
 |------------|---------|
-| Medium level | 8  |                                                 
+| Portability | 8  |                                                 
 | Offline mode| 7 |
 | Single player |  7 |
-| Portability| 5 |
+| Medium level| 5 |
 
 
 
@@ -15,10 +15,10 @@
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-| Medium level          | 8  |   + +   |  Datum     |    +    |   +     |
+| Portability           | 8  |   + +   |  Datum     |    +    |   +     |
 | Offline mode          | 7  |    +    |  Datum     |   +     |    +    |
 | Single player         | 7  |    +    |  Datum     |    + -  |   + -   |
-| Portability           | 5  |   + +   |  Datum     |  + -    |    +    | 
+| Medium level          | 5  |   + +   |  Datum     |  + -    |    +    | 
 | Score(+)              |    |    47   |     0      |    27   |   27    |  
 | Score(-)              |    |   +0    |     0      |   -12   |   -7    |
 | Total                 |    |   40    |     0      |    15   |    20   |
@@ -26,22 +26,22 @@
 
 | Design no | Objective | Score allocated | Justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-| 1 | Medium level   |16|    |
+| 1 | Portability  |16|    |
 |   | Offline player | 7|    | 
 |   | Single player  |7|    |
-|   | Portability    |10|    |
-| 2 | Medium level   |0  |
+|   | Medium level    |10|    |
+| 2 | Portability   |0  |
 |   | Offline player |0  |
 |   | Single player  |0  |
-|   |  Portability   |0  |
-| 3 | Medium level   |8|  | 
+|   |  Medium level   |0  |
+| 3 | Portability   |8|  | 
 |   | Offline player |7|  |
 |   |  Single player |0|   |
-|   | Portability    |0|   |
-| 4 | Medium level  |8|  |
+|   | Medium level   |0|   |
+| 4 | Portability  |8|  |
 |   | Offline player |7|   |
 |   |  Single player |-0|  |
-|   |  Portability   |5|  |
+|   |  Medium level  |5|  |
 
 
 
