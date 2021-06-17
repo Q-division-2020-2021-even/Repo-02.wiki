@@ -4,10 +4,10 @@
 ### Task-1 Assign weights to objectives 
 | Objectives | Weights |
 |------------|---------|
-| Medium level | 10  |                                                 
-| Offline mode| 9  |
-| Single player |  8 |
-| Portability| 6 |
+| Medium level | 8  |                                                 
+| Offline mode| 7 |
+| Single player |  7 |
+| Portability| 5 |
 
 
 
@@ -15,33 +15,33 @@
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-| Medium level          | 10 |  + +    |  Datum     |    + +  |   + +   |
-| Offline mode           | 9  |  + +    |  Datum     |   + +   |    +    |
-| Single player          | 8  |  + +    |  Datum     |    + -  |   - -   |
-| Portability             | 6  |  + +    |  Datum     |  + -    |    +    | 
-| Score(+)               |    |   +76   |     0      |   +62   |   +37   | 
-| Score(-)               |    |   +0    |     0      |   -22   |   -28   |
-| Total                  |    |   +76   |     0      |   +44   |    +9   |
+| Medium level          | 8  |   + +   |  Datum     |    +    |   +     |
+| Offline mode          | 7  |    +    |  Datum     |   +     |    +    |
+| Single player         | 7  |    +    |  Datum     |    + -  |   + -   |
+| Portability           | 5  |   + +   |  Datum     |  + -    |    +    | 
+| Score(+)              |    |    47   |     0      |    27   |   27    |  
+| Score(-)              |    |   +0    |     0      |   -12   |   -7    |
+| Total                 |    |   40    |     0      |    15   |    20   |
 
 
 | Design no | Objective | Score allocated | Justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-| 1 | Medium level   |20|    |
-|   | Offline player  18|    | 
-|   | Single player  |16|    |
-|   | Portability    |16|    |
-| 2 | Medium level  |0  |
+| 1 | Medium level   |16|    |
+|   | Offline player | 7|    | 
+|   | Single player  |7|    |
+|   | Portability    |10|    |
+| 2 | Medium level   |0  |
 |   | Offline player |0  |
 |   | Single player  |0  |
 |   |  Portability   |0  |
-| 3 | Medium level   |20|  | 
-|   | Offline player |18|  |
+| 3 | Medium level   |8|  | 
+|   | Offline player |7|  |
 |   |  Single player |0|   |
 |   | Portability    |0|   |
-| 4 | Medium level  |20|  |
-|   | Offline player |9|   |
-|   |  Single player |-16|  |
-|   |  Portability   |8|  |
+| 4 | Medium level  |8|  |
+|   | Offline player |7|   |
+|   |  Single player |-0|  |
+|   |  Portability   |5|  |
 
 
 
