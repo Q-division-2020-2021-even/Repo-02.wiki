@@ -4,22 +4,21 @@
 ### Task-1 Assign weights to objectives 
 | Objectives | Weights |
 |------------|---------|
-| Safety | 10  |                                                 
-| Easy of use | 9  |
-| Portability |  8 |
-| Use of standard parts | 8 |
-| Cost | 6 |
+| Medium level | 10  |                                                 
+| Offline mode| 9  |
+| Single player |  8 |
+| Portability| 6 |
+
 
 
 ### Task-2 Write Pugh for the 4 alternative designs shown in figure
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-| Safety                 | 10 |  + +    |  Datum     |    + +  |   + +   |
-| Easy of use            | 9  |  + +    |  Datum     |   + +   |    +    |
-| Portability            | 8  |  + +    |  Datum     |    + -  |   - -   |
-| Use of standard parts  | 8  |  + +    |  Datum     |  + -    |    +    | 
-| Cost                   | 6  |   +     |  Datum     |   + -   |   - -   | 
+|Medium level            | 10 |  + +    |  Datum     |    + +  |   + +   |
+| Offline mode           | 9  |  + +    |  Datum     |   + +   |    +    |
+| Single player          | 8  |  + +    |  Datum     |    + -  |   - -   |
+| Portablity             | 6  |  + +    |  Datum     |  + -    |    +    | 
 | Score(+)               |    |   +76   |     0      |   +62   |   +37   | 
 | Score(-)               |    |   +0    |     0      |   -22   |   -28   |
 | Total                  |    |   +76   |     0      |   +44   |    +9   |
@@ -27,26 +26,23 @@
 
 | Design no | Objective | Score allocated | Justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-| 1 | Safety | 20 | As it is made-up of cardboard so it is safe |
-|   | Easy of use | 18|   Joystick helps player to play easily than hydraulic | 
-|   | Portability |16| It is small and handy |
-|   | Use of standard  parts |16| Joystick and servo motors are used for easy control and movement |
-|   | Cost |6| Comparatively cheaper |
-| 2 | Safety | 0 |
-|   | Easy of use | 0|
-|   | Portability |0|
-|   |  Use of standard  parts |0|
-|   | Cost |0|
-| 3 | Safety |20| It is made-up of Thermocol which is light and handy | 
-|   | Easy of use |  18 | Better control than model 2 |
-|   | Portability | 0 | Thermocol is not so strong |
-|   |  Use of standard  parts | 0 | Joystick and laptop speakers are used |
-|   | Cost |0| It costs little more than model 2 because of mobile speakers used |
-| 4 | Safety |20| It looks safe as we have used plastic |
-|   | Easy of use |9|  It would be little difficult because of laptop |
-|   | Portability |-16| It would be tougher to carry because of laptop |
-|   |  Use of standard  parts |8| Because of mobile and laptop |
-|   | Cost |-12| As it has lot of costly components like mobile n laptop |
+| 1 | Medium level   |20|    |
+|   | Offline player  18|    | 
+|   | Single player  |16|    |
+|   | Portability    |16|    |
+| 2 | Medium leveb   |0  |
+|   | Offline player |0  |
+|   | Single player  |0  |
+|   |  Portability   |0  |
+| 3 | Medium level   |20|  | 
+|   | Offline player |18|  |
+|   |  Single player |0|   |
+|   | Portability    |0|   |
+| 4 | Medium level   |20|  |
+|   | Offline player |9|   |
+|   |  Single player |-16|  |
+|   |  Portability   |8|  |
+
 
 
 
