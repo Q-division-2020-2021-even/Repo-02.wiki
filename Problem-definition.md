@@ -29,7 +29,7 @@
 |9.What will be the radius of the ball?|1-1.5 cm|C|
 |10.What should be the difficulty level of the  game ?|Medium|O|
 |11.How do you want to notify at the completion of the game?|beep sound |F|.
-
+|12.How should the maze board game unit be?|Portable|0|
 
 ### Task C: Combine objectives for user 01 and user 02
 
@@ -41,7 +41,7 @@
 |4| Single player | Owner | Common with 4 |
 |5| Offline mode | Owner | Common with 3 |
 |6| Medium level |  Owner | Common with 2 |
-
+|7|Portable game | Owner | Unique |
 
 
 
