@@ -1,4 +1,4 @@
-### B.1 Frame questions and get answer for user 01   Children
+### Task B.1 Frame questions and get answer for user 01   Children
 
 |Frame the questions and ask your partner| Write answer |In the answer an objective constraint of function? write O/F/C|
 |----------------------------------------|--------------|--------------------------------------------------------------|
@@ -15,7 +15,7 @@
 |11.What should be the color of the ball?|White |c|
 
 
-### B.2 Frame questions and get answer for user 02 -Game Zone Owner 
+### Task B.2 Frame questions and get answer for user 02 -Game Zone Owner 
 |Frame the question and ask your patner|Write Answer|Is the answer an objective, constraint or function|
 |--------------------------------------|------------|--------------------------------------------------|
 |1.What will be the weight of the game ?|Less than 2 kg|C|
