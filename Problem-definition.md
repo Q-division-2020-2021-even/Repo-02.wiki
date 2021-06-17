@@ -79,7 +79,7 @@
 
 
 
-### Combined Problem definition of user 1 and 2
+### Task 4: Combined Problem definition of user 1 and 2
 Design a Maze Game for the children and Game zone owners  of the malls  for  entertainment .The complete game will be offline where single player can play the game with medium 
 level difficulty .It will be made up of cardboard and its color will be blue.
 
