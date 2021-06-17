@@ -4,7 +4,7 @@
 |----------------------------------------|--------------|--------------------------------------------------------------|
 |1. What game do you want? | Maze board game | C |
 |2.How do you want to play the game| Control or move by remote |F|
-|3.What should the app look like?|Blue in color |O|  
+|3.What should the app look like?|Blue in color |C|  
 |4.What should be the difficulty level of the game?| Medium |O|
 |5.What do you want when the game is over?|"well done" with music |F|
 |6.Should it be offline/online gaming ?|Offline |O|
@@ -35,13 +35,12 @@
 
 | Sl.no |   List all objectives    |   User name   | Write(common, unique, contradictory) |
 |-------|--------------------------|---------------|--------------------------------------|
-|1| Blue in color | Children | Unique |
-|2| Medium | Children | common with 7 |
-|3| Offline | children | Common with 6 |
-|4| Single player | Children | Common with 5|
-|5| Single player | Owner | Common with 4 |
-|6| Offline mode | Owner | Common with 3 |
-|7| Medium |  Owner | Common with 2 |
+|1| Medium | Children | common with 7 |
+|2| Offline | children | Common with 6 |
+|3| Single player | Children | Common with 5|
+|4| Single player | Owner | Common with 4 |
+|5| Offline mode | Owner | Common with 3 |
+|6| Medium |  Owner | Common with 2 |
 
 
 
@@ -61,7 +60,7 @@
 |5| White | Children | Common with 7|
 |6|Maze board game | Children | Unique |
 |7|white colour|owner|common with 5|
-
+|8|Blue in color | Children | Unique |
 
 
 
