@@ -41,7 +41,7 @@
 | 4 | Portability  |8|  As it is connected to mobile its would be slight difficult for portability|
 |   | Offline player |7|  No internet connectivity is needed|
 |   |  Single player |0| It would be difficult for players to play as it is connected to tab |
-|   |  Medium level  |5|  |Simple medium level with players friendly | 
+|   |  Medium level  |5|  Simple medium level with players friendly | 
 
 
 
