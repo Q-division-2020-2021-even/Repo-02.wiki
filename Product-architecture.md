@@ -15,10 +15,10 @@
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-|Medium level            | 10 |  + +    |  Datum     |    + +  |   + +   |
+| Medium level          | 10 |  + +    |  Datum     |    + +  |   + +   |
 | Offline mode           | 9  |  + +    |  Datum     |   + +   |    +    |
 | Single player          | 8  |  + +    |  Datum     |    + -  |   - -   |
-| Portablity             | 6  |  + +    |  Datum     |  + -    |    +    | 
+| Portability             | 6  |  + +    |  Datum     |  + -    |    +    | 
 | Score(+)               |    |   +76   |     0      |   +62   |   +37   | 
 | Score(-)               |    |   +0    |     0      |   -22   |   -28   |
 | Total                  |    |   +76   |     0      |   +44   |    +9   |
@@ -30,7 +30,7 @@
 |   | Offline player  18|    | 
 |   | Single player  |16|    |
 |   | Portability    |16|    |
-| 2 | Medium leveb   |0  |
+| 2 | Medium level  |0  |
 |   | Offline player |0  |
 |   | Single player  |0  |
 |   |  Portability   |0  |
@@ -38,7 +38,7 @@
 |   | Offline player |18|  |
 |   |  Single player |0|   |
 |   | Portability    |0|   |
-| 4 | Medium level   |20|  |
+| 4 | Medium level  |20|  |
 |   | Offline player |9|   |
 |   |  Single player |-16|  |
 |   |  Portability   |8|  |
