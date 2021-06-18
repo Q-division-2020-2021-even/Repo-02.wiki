@@ -17,13 +17,13 @@
 ### Function tree
     
 
-| Maze holding unit | Notification | Controller |
+| Maze holding unit | Notification | Controlling unit |
 |-------------------|--------------|------------|
 | Medium level branching | Red light when game gets over | Move up |
 | Maze board should move front | Beep sound when game get over | Move down |
 | Maze board should move back | "Good luck next time" message when player fails to complete game in 100 seconds | Move left |
 | Maze board should move left | Light should on when game gets started | Move right |
-| Maze board should move right | Lighting to work in night | Restart button |
+| Maze board should move right | Lighting to work in night | Restart  |
 | | Sound effect while playing game | |
 
 
