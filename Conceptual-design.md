@@ -80,7 +80,8 @@
 ------------------------------
 ### 1751-Design Model 2
 
-![IMG-20210615-WA0015](https://user-images.githubusercontent.com/83571871/122082583-bfab9a80-ce1d-11eb-89d0-567badf9f95d.jpg)
+![WhatsApp Image 2021-06-18 at 3 08 41 PM](https://user-images.githubusercontent.com/83570046/122541408-3b3c6000-d047-11eb-8015-68ed10b07bd8.jpeg)
+
 
 --------------------------------------
 ### 1752-Design Model 1
