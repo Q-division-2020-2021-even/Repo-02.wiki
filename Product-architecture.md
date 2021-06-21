@@ -82,9 +82,9 @@
 
 |Maze holding unit|Notification|Controlling unit|
 |-----------------|------------|---------------|
-|Energy| | |
-|Data|              |                     |
-|Material|          |                     |
+|Energy|![wrong](https://user-images.githubusercontent.com/83573258/122713579-88a51100-d283-11eb-8c5e-13f4e857b47b.png) Wrong |![tick](https://user-images.githubusercontent.com/83573258/122713578-88a51100-d283-11eb-946b-af0c4bc15b28.png) Right
+|Data|![tick](https://user-images.githubusercontent.com/83573258/122713578-88a51100-d283-11eb-946b-af0c4bc15b28.png) Right|![tick](https://user-images.githubusercontent.com/83573258/122713578-88a51100-d283-11eb-946b-af0c4bc15b28.png) Right|
+|Material|![wrong](https://user-images.githubusercontent.com/83573258/122713579-88a51100-d283-11eb-8c5e-13f4e857b47b.png) Wrong |![tick](https://user-images.githubusercontent.com/83573258/122713578-88a51100-d283-11eb-946b-af0c4bc15b28.png) Right|
 
 
 
