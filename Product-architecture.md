@@ -82,7 +82,7 @@
 
 |Maze holding unit|Notification|Controlling unit|
 |-----------------|------------|---------------|
-|Energy|            |                     |
+|Energy| | |
 |Data|              |                     |
 |Material|          |                     |
 
