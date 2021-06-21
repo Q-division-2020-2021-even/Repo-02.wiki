@@ -45,10 +45,10 @@
 
 
 
-## Concept selected 
+# Concept selected 
 ![20210616_090132](https://user-images.githubusercontent.com/83573258/122154053-c8ce5300-ce81-11eb-91e4-8fcd8b108bf8.jpg)
 
-### Function clustering 
+## Function clustering 
 ![CaptGYYure](https://user-images.githubusercontent.com/83581278/122426689-12b45780-cfae-11eb-8588-5f9088736285.PNG)
 
 
@@ -68,7 +68,7 @@
 
 
 
-### Subsystem list 
+## Subsystem list 
 | Sl.no | Subsystem |
 |-------|-----------|
 |1|Maze holding unit|
