@@ -50,8 +50,49 @@
 
 
 
+| Maze holding unit | Notification | Controlling unit |
+|-------------------|--------------|------------------|
+| Medium level branching|Red light when game gets over|Move front|
+|Maze board should move front|Beep sound when game gets over|Move back|
+|Maze board should move back|"Good luck next time when player fails to complete game in 100 second|Move left|
+|Maze board should move left|Light should on when game gets started|Move right|
+|Maze board should move right|Lighting to work in night|Restart game|
+| |Sound effect while playing game||
 
 
 
 
 
+
+
+### Subsystem list 
+| Sl.no | Subsystem |
+|-------|-----------|
+|1|Maze holding unit|
+|2|Notification|
+|3|Controlling unit|
+
+
+
+
+### Interaction details between subsystems 
+
+|Maze holding unit|Notification|Controlling unit|
+|-----------------|------------|---------------|
+|Energy|            |                     |
+|Data|              |                     |
+|Material|          |                     |
+
+
+
+|Notification|Controlling unit|Maze holding unit|
+|------------|----------------|-----------------|
+|Energy|            |                     |
+|Data|              |                     |
+|Material|          |                     |
+
+|Controlling unit|Maze holding unit|Notification|
+|----------------|-----------------|------------|
+|Energy|            |                     |
+|Data|              |                     |
+|Material|          |                     |
