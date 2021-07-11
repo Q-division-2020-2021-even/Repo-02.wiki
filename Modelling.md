@@ -1,0 +1,19 @@
+## 3-D Model
+![20210711_204319](https://user-images.githubusercontent.com/83573258/125200563-55a1dc00-e289-11eb-85d9-75582c619ac1.jpg)
+![20210711_204431](https://user-images.githubusercontent.com/83573258/125200565-576b9f80-e289-11eb-951b-d6f2d951984d.jpg)
+
+## Bill of materials
+
+|Sl.no	|Component Name	|Quantity|	Image	|Approximate price|
+|-------|---------------|--------|--------------|-----------------|
+|1.|	Cardboard|1|![Cardboard image](https://user-images.githubusercontent.com/83573258/125200900-846c8200-e28a-11eb-9864-16e7728c80eb.jpg)| ---|
+|2.|	Arduino UNO|1|![arduino image](https://user-images.githubusercontent.com/83573258/125200906-89c9cc80-e28a-11eb-909e-003673d56b5e.jpg)|800/-|
+|3.|	Mini beard board|1|![breadboard image](https://user-images.githubusercontent.com/83573258/125200915-951cf800-e28a-11eb-86bf-e38b1ee7e3de.jpg)	 	              |50/-|
+|4.|	Servo motors|2|	![servo motor image](https://user-images.githubusercontent.com/83573258/125200929-a36b1400-e28a-11eb-86e9-587b3464d8fa.jpg) 	                                                                                                          |300/-(pair)|
+|5.|	Joystick|1|![joystick image](https://user-images.githubusercontent.com/83573258/125200931-a6660480-e28a-11eb-93c1-edd1d1542407.jpg)	 	                                                                                                               |120/-|
+|6.|	Jumper wires|10 each|![jumper wires image](https://user-images.githubusercontent.com/83573258/125200938-b0880300-e28a-11eb-9c5e-ed9e9ecc5c62.jpg) 	                                                                                                      |100/-|
+|7.|	Hot glue gun|1|	![hot glue gun image](https://user-images.githubusercontent.com/83573258/125200942-b5e54d80-e28a-11eb-92db-9105d3876ea0.jpg) 	                                                                                                                 |250/-|
+|8.|	Cutter blade|1|	![cutter blade image](https://user-images.githubusercontent.com/83573258/125200949-bbdb2e80-e28a-11eb-82c0-3468e2d1b5f5.jpg) 	                                                                                                                  |60/-|
+|9.|	Fevicol|1|![fevicol image](https://user-images.githubusercontent.com/83573258/125200956-c09fe280-e28a-11eb-8ca5-42c9e89929ac.jpg)	 	                                                                                                                |25/-|
+|10.|	Insulation tape|1|![tape image](https://user-images.githubusercontent.com/83573258/125200964-cc8ba480-e28a-11eb-857b-70712472e4f8.jpg)		 	                                                                                                   |20/-|
+|11.|	Pins|1|	 ![pins image](https://user-images.githubusercontent.com/83573258/125200965-ce556800-e28a-11eb-8765-42219ff1a60a.jpg)|20/-|
