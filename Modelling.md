@@ -5,8 +5,14 @@
 ## Circuit Diagram
 ![Capturdde](https://user-images.githubusercontent.com/83581278/125206230-c81fb580-e2a3-11eb-9238-0b61e1a5b06d.PNG)
 
-_**link**_
+_**Link**_
 https://www.tinkercad.com/things/9ygt69So4Wi-/editel?sharecode=Deg07Bmaaw30GMFO5PpzJOzXtQ4TMOP6bEvGqL8SaH8
+## LED SCREEN OUTPUT
+<img width="800" alt="MAZE SCREEN" src="https://user-images.githubusercontent.com/83570046/125208177-8d6f4a80-e2ae-11eb-8ba7-147407651c88.png">
+
+_**Link**_
+https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0uLs6ZWwjZ9dYFK4s9smE-61dQgaXxVAbXvEBWwL8
+
 
 ## Bill of materials
 
