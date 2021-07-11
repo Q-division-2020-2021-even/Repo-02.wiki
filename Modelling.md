@@ -2,6 +2,12 @@
 ![20210711_204319](https://user-images.githubusercontent.com/83573258/125200563-55a1dc00-e289-11eb-85d9-75582c619ac1.jpg)
 ![20210711_204431](https://user-images.githubusercontent.com/83573258/125200565-576b9f80-e289-11eb-951b-d6f2d951984d.jpg)
 
+## circuit diagram
+![Capturdde](https://user-images.githubusercontent.com/83581278/125206230-c81fb580-e2a3-11eb-9238-0b61e1a5b06d.PNG)
+
+_**link**_
+https://www.tinkercad.com/things/9ygt69So4Wi-/editel?sharecode=Deg07Bmaaw30GMFO5PpzJOzXtQ4TMOP6bEvGqL8SaH8
+
 ## Bill of materials
 
 |Sl.no	|Component Name	|Quantity|	Image	|Approximate price|
