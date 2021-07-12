@@ -1,0 +1,29 @@
+## MOTOR SIZING
+|SL.No|OBJECT|MASS(in kg)|AREA(in m^2)|VOLUME(in m^3)|
+|-----|------|-----------|------------|--------------|
+|1.|  White Cardboard|0.37206 |0.0216|0.00054|
+|2.|Ball|0.1095|1.5(r)|0.00001414|
+
+Total mass on the servomotor=0.48156kg
+Torque=mass * radius 
+      =0.48156kg * 2
+      =0.96312kg-cm
+FOS=1.5
+**Therefore,TowerPro SG 90 @6.6V is required.**
+## BATTERY SIZING
+|SL.No|OBJECT|QUANTITY|VOLTAGE|CURRENT|
+|-----|------|--------|-------|-------|
+|1.|SERVO MOTOR | 2 | 5V|1400mA|
+
+FOS=1.2
+### TOTAL POWER REQUIRED=
+5V->14mA
+
+### POWER SPECIFICATION:-
+  5V->1400 * FOS =1680
+   5V->1680
+### ADAPTER SPECIFICATION:-
+ 5V-> 1A
+### BATTERY SPECIFICATION:-
+5V-0.96Ah
+
