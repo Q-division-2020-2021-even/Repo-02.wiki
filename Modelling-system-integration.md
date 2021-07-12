@@ -31,7 +31,6 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 |11.|	Pins|1|Helps to attach parts|![pins image](https://user-images.githubusercontent.com/83573258/125200965-ce556800-e28a-11eb-8765-42219ff1a60a.jpg)|20/-|
 |12| Potentiometer|2|Potentiometers,are a type of resistor used to control the output signal on an electronic device. They have a small shaft on top that functions like a knob; when the user turns the shaft, it turns the resistance on the signal up or down.|![potentiometer](https://user-images.githubusercontent.com/83573258/125227304-4bff8f00-e2f0-11eb-9191-8671539a0e80.jpg)|--|
 
-## Electric circuit
 
 
 
