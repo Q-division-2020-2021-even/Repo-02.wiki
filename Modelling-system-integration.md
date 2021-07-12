@@ -30,7 +30,7 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 |10.|	Insulation tape|1| Helps to attach parts|![tape image](https://user-images.githubusercontent.com/83573258/125200964-cc8ba480-e28a-11eb-857b-70712472e4f8.jpg)		 	                                                                                                   |20/-|
 |11.|	Pins|1|Helps to attach parts|![pins image](https://user-images.githubusercontent.com/83573258/125200965-ce556800-e28a-11eb-8765-42219ff1a60a.jpg)|20/-|
 |12| Potentiometer|2|Potentiometers,are a type of resistor used to control the output signal on an electronic device. They have a small shaft on top that functions like a knob; when the user turns the shaft, it turns the resistance on the signal up or down.|![potentiometer](https://user-images.githubusercontent.com/83573258/125227304-4bff8f00-e2f0-11eb-9191-8671539a0e80.jpg)|--|
-|13| RGB LED |2| Lightning in game looks attractive while playing|![led](https://user-images.githubusercontent.com/83573258/125233420-211b3800-e2fc-11eb-862f-4f6d7ad4dd7d.jpg)|50/-|
+|13| RGB LED |2| Lightning in ga****me looks attractive while playing|![led](https://user-images.githubusercontent.com/83573258/125233420-211b3800-e2fc-11eb-862f-4f6d7ad4dd7d.jpg)|50/-|
 |14| Piezo|1| Music while playing game|![peizo](https://user-images.githubusercontent.com/83573258/125233749-dd74fe00-e2fc-11eb-84f0-9cbcdd076165.jpg)|35/-|
 
 
@@ -45,15 +45,17 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 
 ### Maze board weight calculation
 
-Base: 0.86125kg (0.2m*0.25m*0.025m)
-
-2*Grey and orange colored(side): 0.37206kg (0.12m*0.12*0.025m)
-
-4*Yellow sheet: 0.2067kg (0.12*0.1m*0.025m)
-
-1*Grey sheet: 0.1378kg (0.1m*0.08m*0.025m)
+|QUANTITY|OBJECTS| WEIGHT| DIMENSIONS|
+|--------|-------|-----|-----------|
+|1.|Base|0.86125kg| (0.2m*0.25m*0.025m)|
+|2|Grey and orange colored(side)| 0.37206kg| (0.12m*0.12*0.025m)|
+|4|Yellow sheet| 0.2067kg| (0.12*0.1m*0.025m)|
+|1|Grey sheet| 0.1378kg |(0.1m*0.08m*0.025m)|
 
 All other components: 0.3080kg
+
+Density of cardboard=689kg/m^3
+
 
           Total weight: 1.83581kg
 
