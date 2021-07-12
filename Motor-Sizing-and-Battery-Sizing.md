@@ -1,8 +1,8 @@
 ## MOTOR SIZING
-|SL.No|OBJECT|MASS(in kg)|AREA(in m^2)|VOLUME(in m^3)|
-|-----|------|-----------|------------|--------------|
-|1.|  White Cardboard|0.37206 |0.0216|0.00054|
-|2.|Ball|0.1095|1.5(r)|0.00001414|
+|SL.No|OBJECT|MASS(in kg)|AREA(in m^2)|VOLUME(in m^3)|MATERIAL& ITS DENSITY|DIMENSIONS|
+|-----|------|-----------|------------|--------------|---------------------|----------|
+|1.|  White Cardboard|0.37206 |0.0216|0.00054|CARDBOARD(689KG/M^3)|(0.18m*0.12m*0.0025m)|
+|2.|Ball|0.1095|1.5(r)|0.00001414|STEEL(7.75KG/M^#)|(radius=1.5cm)|
 
 Total mass on the servomotor=0.48156kg
 
