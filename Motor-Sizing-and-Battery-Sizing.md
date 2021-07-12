@@ -20,16 +20,21 @@ FOS=1.5
 |SL.No|OBJECT|QUANTITY|VOLTAGE|CURRENT|
 |-----|------|--------|-------|-------|
 |1.|SERVO MOTOR | 2 | 5V|1400mA|
+|2.|LED RGB|1|5V|50mA|
+|3.|Piezo speakers|1|5V|30mA|
 
 FOS=1.2
 ### TOTAL POWER REQUIRED=
-5V->14mA
+5V->1480mA
+
 
 ### POWER SPECIFICATION:-
-  5V->1400 * FOS =1680
-   5V->1680
+  5V->1400 * FOS =1776mA
+   5V->1776mA
 ### ADAPTER SPECIFICATION:-
- 5V-> 1A
+ 5V-> 2A
+
+Battery Runtime = 5 hrs
 ### BATTERY SPECIFICATION:-
-5V-0.96Ah
+5V-10Ah
 
