@@ -52,7 +52,7 @@ Base: 0.86125kg (0.2m*0.25m*0.025m)
 
 4*Yellow sheet: 0.2067kg (0.12*0.1m*0.025m)
 
-1*Orange sheet: 0.1378kg (0.1m*0.08m*0.025m)
+1*Grey sheet: 0.1378kg (0.1m*0.08m*0.025m)
 
 All other components: 0.3080kg
 
