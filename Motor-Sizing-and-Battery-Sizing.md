@@ -5,11 +5,17 @@
 |2.|Ball|0.1095|1.5(r)|0.00001414|
 
 Total mass on the servomotor=0.48156kg
+
 Torque=mass * radius 
-      =0.48156kg * 2
-      =0.96312kg-cm
+      
+=0.48156kg * 2
+
+=0.96312kg-cm
+
 FOS=1.5
+
 **Therefore,TowerPro SG 90 @6.6V is required.**
+
 ## BATTERY SIZING
 |SL.No|OBJECT|QUANTITY|VOLTAGE|CURRENT|
 |-----|------|--------|-------|-------|
