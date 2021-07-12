@@ -48,7 +48,7 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 
 Base: 0.86125kg (0.2m*0.25m*0.025m)
 
-1*Grey and orange colored(side): 0.37206kg (0.12m*0.12*0.025m)
+2*Grey and orange colored(side): 0.37206kg (0.12m*0.12*0.025m)
 
 4*Yellow sheet: 0.2067kg (0.12*0.1m*0.025m)
 
