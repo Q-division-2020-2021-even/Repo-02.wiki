@@ -34,7 +34,7 @@ FOS=1.2
 ### ADAPTER SPECIFICATION:-
  5V-> 2A
 
-Battery Runtime = 5 hrs
+**Battery Runtime = 5 hrs**
 ### BATTERY SPECIFICATION:-
 5V-10Ah
 
