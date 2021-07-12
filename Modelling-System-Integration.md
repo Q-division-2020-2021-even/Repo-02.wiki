@@ -13,6 +13,9 @@ https://www.tinkercad.com/things/9ygt69So4Wi-/editel?sharecode=Deg07Bmaaw30GMFO5
 _**Link**_
 https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0uLs6ZWwjZ9dYFK4s9smE-61dQgaXxVAbXvEBWwL8
 
+## Flow chart
+![fc](https://user-images.githubusercontent.com/83573258/125243122-482d3600-e30b-11eb-97da-f3f64d645aa4.png)
+
 
 ## Bill of materials
 
