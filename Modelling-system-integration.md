@@ -30,8 +30,7 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 |10.|	Insulation tape|1| Helps to attach parts|![tape image](https://user-images.githubusercontent.com/83573258/125200964-cc8ba480-e28a-11eb-857b-70712472e4f8.jpg)		 	                                                                                                   |20/-|
 |11.|	Pins|1|Helps to attach parts|![pins image](https://user-images.githubusercontent.com/83573258/125200965-ce556800-e28a-11eb-8765-42219ff1a60a.jpg)|20/-|
 |12| Potentiometer|2|Potentiometers,are a type of resistor used to control the output signal on an electronic device. They have a small shaft on top that functions like a knob; when the user turns the shaft, it turns the resistance on the signal up or down.|![potentiometer](https://user-images.githubusercontent.com/83573258/125227304-4bff8f00-e2f0-11eb-9191-8671539a0e80.jpg)|--|
-
-
+|13| RGB LED |2| Lightning in game looks attractive while playing|![led](https://user-images.githubusercontent.com/83573258/125233420-211b3800-e2fc-11eb-862f-4f6d7ad4dd7d.jpg)|50/-|
 
 
 
@@ -39,10 +38,10 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 
 |Sl.no|	Component|	No of components|	Weight	Dimension| 
 |-----|----------|----------------------|------------------------|
-|1|	Buttons and potentiometer|4 and 2 respectively	|250 gms	|      ---|
-|2|	Arduino UNO|	1	|25 gms	        |     ---|
-|3|	Bread board|	1	|13 gms	        |    ---|
-|4|	Servo motors|	2	|2*9=18 gms     |  ---|
+|1|	Buttons and potentiometer|4 and 2 respectively	|250 gms|---|
+|2|	Arduino UNO|	1	|25 gms	        |---|
+|3|	Bread board|	1	|13 gms	        |---|
+|4|	Servo motors|	2	|2*9=18 gms     |---|
 
 ### Maze board weight calculation
 
