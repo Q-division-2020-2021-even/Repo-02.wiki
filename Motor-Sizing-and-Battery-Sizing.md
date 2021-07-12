@@ -4,6 +4,8 @@
 |1.|  White Cardboard|0.37206 |0.0216|0.00054|CARDBOARD(689KG/M^3)|(0.18m*0.12m*0.0025m)|
 |2.|Ball|0.1095|1.5(r)|0.00001414|STEEL(7.75KG/M^3)|(radius=1.5cm)|
 
+coefficient of friction between steel and cardboard=0.3
+
 Total mass on the servomotor=0.48156kg
 
 Torque=mass * radius 
