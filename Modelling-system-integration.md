@@ -29,3 +29,35 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 |9.|	Fevicol|1|![fevicol image](https://user-images.githubusercontent.com/83573258/125200956-c09fe280-e28a-11eb-8ca5-42c9e89929ac.jpg)	 	                                                                                                                |25/-|
 |10.|	Insulation tape|1|![tape image](https://user-images.githubusercontent.com/83573258/125200964-cc8ba480-e28a-11eb-857b-70712472e4f8.jpg)		 	                                                                                                   |20/-|
 |11.|	Pins|1|	 ![pins image](https://user-images.githubusercontent.com/83573258/125200965-ce556800-e28a-11eb-8765-42219ff1a60a.jpg)|20/-|
+
+
+## Electric circuit
+
+
+
+
+## 
+
+|Sl.no|	Component|	No of components|	Weight	Dimension| 
+|-----|----------|----------------------|------------------------|
+|1|	Buttons and potentiometer|4 and 2 respectively	|250 gms	|      ---|
+|2|	Arduino UNO|	1	|25 gms	        |     ---|
+|3|	Bread board|	1	|13 gms	        |    ---|
+|4|	Servo motors|	2	|2*9=18 gms     |  ---|
+
+### Maze board weight calculation
+
+Base: 0.86125kg (0.2m*0.25m*0.025m)
+
+1*White coloured(background): 0.37206kg (0.12m*0.12*0.025m)
+
+4*Yellow sheet: 0.2067kg (0.12*0.1m*0.025m)
+
+1*Orange sheet: 0.1378kg (0.1m*0.08m*0.025m)
+
+All other components: 0.3080kg
+
+          Total weight: 1.83581kg
+
+
+
