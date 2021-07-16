@@ -16,7 +16,7 @@ Torque=mass * radius
 
 FOS=1.5
 
-**Therefore,TowerPro SG 90 @4.8V is required.**
+**Therefore,TowerPro SG 90(60rpm) @4.8V is required.**
 
 ## BATTERY SIZING
 |SL.No|OBJECT|QUANTITY|VOLTAGE|CURRENT|
