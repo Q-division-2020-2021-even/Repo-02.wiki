@@ -24,6 +24,8 @@ FOS=1.5
 |1.|SERVO MOTOR | 2 | 5V|1400mA|
 |2.|LED RGB|1|5V|50mA|
 |3.|Piezo speakers|1|5V|30mA|
+|4.|Ardino uno|1|
+|5.|sensors|3|
 
 FOS=1.2
 ### TOTAL POWER REQUIRED=
