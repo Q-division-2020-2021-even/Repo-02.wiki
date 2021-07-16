@@ -37,8 +37,8 @@ https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0
 |14| Piezo|1| Music while playing game|![peizo](https://user-images.githubusercontent.com/83573258/125233749-dd74fe00-e2fc-11eb-84f0-9cbcdd076165.jpg)|35/-|
 |15| Screw and bolt| 1 pair |To fix maze board|![screw](https://user-images.githubusercontent.com/83573258/125263519-b92b1880-e320-11eb-9dea-902e08fda026.jpg)|20/-|
 |16|Ball|1|To play the game|![download](https://user-images.githubusercontent.com/83571871/125889458-1d081e33-5e12-4b6c-8baa-9fbd4f9849bb.jpg)|20|
-|17|Touch Sensor|1*3|To sense the ball and display message when game gets over|![download (2)](https://user-images.githubusercontent.com/83571871/125924553-ab6d1d39-deb1-4308-aa5c-02a1ca269594.jpg)
-|150*3=450|
+|17|Touch Sensor|1*3|To sense the ball and display message when game gets over|![download (2)](https://user-images.githubusercontent.com/83571871/125924553-ab6d1d39-deb1-4308-aa5c-02a1ca269594.jpg)|150*3=450|
+
 
 ## 
 
