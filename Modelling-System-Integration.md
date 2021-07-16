@@ -1,5 +1,5 @@
 ## 3-D Model
-![20210711_204319](https://user-images.githubusercontent.com/83573258/125200563-55a1dc00-e289-11eb-85d9-75582c619ac1.jpg)
+![IMG-20210716-WA0017](https://user-images.githubusercontent.com/83573258/125927651-658787b5-36f6-4c4f-9d2f-7bd9f3e1c131.jpg)
 ![20210711_204431](https://user-images.githubusercontent.com/83573258/125200565-576b9f80-e289-11eb-951b-d6f2d951984d.jpg)
 
 ## Circuit Diagram
