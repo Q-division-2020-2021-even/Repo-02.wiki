@@ -8,10 +8,10 @@
 _**Link**_
 https://www.tinkercad.com/things/9ygt69So4Wi-/editel?sharecode=Deg07Bmaaw30GMFO5PpzJOzXtQ4TMOP6bEvGqL8SaH8
 ## LED SCREEN OUTPUT
-<img width="800" alt="MAZE SCREEN" src="https://user-images.githubusercontent.com/83570046/125208177-8d6f4a80-e2ae-11eb-8ba7-147407651c88.png">
+<img width="572" alt="MAZE SCREEN" src="https://user-images.githubusercontent.com/83570046/126956749-8e6f2b78-21f4-4200-a144-498ea97b9e0f.png">
 
 _**Link**_
-https://www.tinkercad.com/things/5IaUN0qP385-bodacious-kasi/editel?sharecode=2-0uLs6ZWwjZ9dYFK4s9smE-61dQgaXxVAbXvEBWwL8
+https://www.tinkercad.com/things/fol03nkidkZ-glorious-krunk/editel?tenant=circuits
 
 ## Flow chart
 ![fc](https://user-images.githubusercontent.com/83573258/125243122-482d3600-e30b-11eb-97da-f3f64d645aa4.png)
