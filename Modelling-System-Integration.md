@@ -10,6 +10,9 @@ https://www.tinkercad.com/things/9ygt69So4Wi-/editel?sharecode=Deg07Bmaaw30GMFO5
 ## LED SCREEN OUTPUT
 <img width="572" alt="MAZE SCREEN" src="https://user-images.githubusercontent.com/83570046/126956749-8e6f2b78-21f4-4200-a144-498ea97b9e0f.png">
 
+## INTEGRATED MAZE BOARD CIRCUIT
+<img width="443" alt="maze circuit simulation " src="https://user-images.githubusercontent.com/83570046/127642527-db411ddc-6233-4610-82eb-3ac2c852a1e1.png">
+
 _**Link**_
 https://www.tinkercad.com/things/fol03nkidkZ-glorious-krunk/editel?tenant=circuits
 
