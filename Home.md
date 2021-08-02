@@ -9,6 +9,3 @@
 |4|Anish|1751|01fe20bee006|
 
 
-## MAZE BOARD GAME
-
-![mazey_YIjtbx2eOZ](https://user-images.githubusercontent.com/83573258/121809638-3a888000-cc7b-11eb-93cb-d59005a1d8f6.jpg)
