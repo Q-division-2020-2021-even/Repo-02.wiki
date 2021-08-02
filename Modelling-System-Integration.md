@@ -1,6 +1,4 @@
-## 3-D Model
-![IMG-20210716-WA0017](https://user-images.githubusercontent.com/83573258/125927651-658787b5-36f6-4c4f-9d2f-7bd9f3e1c131.jpg)
-![20210711_204431](https://user-images.githubusercontent.com/83573258/125200565-576b9f80-e289-11eb-951b-d6f2d951984d.jpg)
+
 
 ## Circuit Diagram
 ![Capturdde](https://user-images.githubusercontent.com/83581278/125206230-c81fb580-e2a3-11eb-9238-0b61e1a5b06d.PNG)
